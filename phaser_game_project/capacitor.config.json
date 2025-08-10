@@ -1,0 +1,6 @@
+{
+  "appId": "com.somya.locationgame",
+  "appName": "Location Game",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
